@@ -1,123 +1,123 @@
 {
-  "hour_utc": "2026-11-28T11:00:00+00:00",
+  "hour_utc": "2026-11-28T20:00:00+00:00",
   "new_products": 4,
   "tasks": [
     {
-      "product_id": "titan-landing-00491-mantenimiento",
+      "product_id": "titan-landing-00500-peluquerias",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-landing-00491-mantenimiento",
+      "product_id": "titan-landing-00500-peluquerias",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-landing-00491-mantenimiento",
+      "product_id": "titan-landing-00500-peluquerias",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-landing-00491-mantenimiento",
+      "product_id": "titan-landing-00500-peluquerias",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-landing-00491-mantenimiento",
+      "product_id": "titan-landing-00500-peluquerias",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
     },
     {
-      "product_id": "titan-seo-00491-mantenimiento",
+      "product_id": "titan-seo-00500-peluquerias",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-seo-00491-mantenimiento",
+      "product_id": "titan-seo-00500-peluquerias",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-seo-00491-mantenimiento",
+      "product_id": "titan-seo-00500-peluquerias",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-seo-00491-mantenimiento",
+      "product_id": "titan-seo-00500-peluquerias",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-seo-00491-mantenimiento",
+      "product_id": "titan-seo-00500-peluquerias",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
     },
     {
-      "product_id": "titan-redes-00491-mantenimiento",
+      "product_id": "titan-redes-00500-peluquerias",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-redes-00491-mantenimiento",
+      "product_id": "titan-redes-00500-peluquerias",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-redes-00491-mantenimiento",
+      "product_id": "titan-redes-00500-peluquerias",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-redes-00491-mantenimiento",
+      "product_id": "titan-redes-00500-peluquerias",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-redes-00491-mantenimiento",
+      "product_id": "titan-redes-00500-peluquerias",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
     },
     {
-      "product_id": "titan-emails-00491-mantenimiento",
+      "product_id": "titan-emails-00500-peluquerias",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-emails-00491-mantenimiento",
+      "product_id": "titan-emails-00500-peluquerias",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-emails-00491-mantenimiento",
+      "product_id": "titan-emails-00500-peluquerias",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-emails-00491-mantenimiento",
+      "product_id": "titan-emails-00500-peluquerias",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-emails-00491-mantenimiento",
+      "product_id": "titan-emails-00500-peluquerias",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
