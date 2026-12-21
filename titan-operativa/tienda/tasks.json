@@ -1,123 +1,123 @@
 {
-  "hour_utc": "2026-12-21T02:00:00+00:00",
+  "hour_utc": "2026-12-21T09:00:00+00:00",
   "new_products": 4,
   "tasks": [
     {
-      "product_id": "titan-landing-01034-eventos",
+      "product_id": "titan-landing-01041-talleres",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-landing-01034-eventos",
+      "product_id": "titan-landing-01041-talleres",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-landing-01034-eventos",
+      "product_id": "titan-landing-01041-talleres",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-landing-01034-eventos",
+      "product_id": "titan-landing-01041-talleres",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-landing-01034-eventos",
+      "product_id": "titan-landing-01041-talleres",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
     },
     {
-      "product_id": "titan-seo-01034-eventos",
+      "product_id": "titan-seo-01041-talleres",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-seo-01034-eventos",
+      "product_id": "titan-seo-01041-talleres",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-seo-01034-eventos",
+      "product_id": "titan-seo-01041-talleres",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-seo-01034-eventos",
+      "product_id": "titan-seo-01041-talleres",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-seo-01034-eventos",
+      "product_id": "titan-seo-01041-talleres",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
     },
     {
-      "product_id": "titan-redes-01034-eventos",
+      "product_id": "titan-redes-01041-talleres",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-redes-01034-eventos",
+      "product_id": "titan-redes-01041-talleres",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-redes-01034-eventos",
+      "product_id": "titan-redes-01041-talleres",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-redes-01034-eventos",
+      "product_id": "titan-redes-01041-talleres",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-redes-01034-eventos",
+      "product_id": "titan-redes-01041-talleres",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
     },
     {
-      "product_id": "titan-emails-01034-eventos",
+      "product_id": "titan-emails-01041-talleres",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-emails-01034-eventos",
+      "product_id": "titan-emails-01041-talleres",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-emails-01034-eventos",
+      "product_id": "titan-emails-01041-talleres",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-emails-01034-eventos",
+      "product_id": "titan-emails-01041-talleres",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-emails-01034-eventos",
+      "product_id": "titan-emails-01041-talleres",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
