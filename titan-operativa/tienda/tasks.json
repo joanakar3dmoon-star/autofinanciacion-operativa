@@ -1,123 +1,123 @@
 {
-  "hour_utc": "2026-12-27T22:00:00+00:00",
+  "hour_utc": "2026-12-28T02:00:00+00:00",
   "new_products": 4,
   "tasks": [
     {
-      "product_id": "titan-landing-01198-turismo",
+      "product_id": "titan-landing-01202-fisioterapia",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-landing-01198-turismo",
+      "product_id": "titan-landing-01202-fisioterapia",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-landing-01198-turismo",
+      "product_id": "titan-landing-01202-fisioterapia",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-landing-01198-turismo",
+      "product_id": "titan-landing-01202-fisioterapia",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-landing-01198-turismo",
+      "product_id": "titan-landing-01202-fisioterapia",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
     },
     {
-      "product_id": "titan-seo-01198-turismo",
+      "product_id": "titan-seo-01202-fisioterapia",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-seo-01198-turismo",
+      "product_id": "titan-seo-01202-fisioterapia",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-seo-01198-turismo",
+      "product_id": "titan-seo-01202-fisioterapia",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-seo-01198-turismo",
+      "product_id": "titan-seo-01202-fisioterapia",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-seo-01198-turismo",
+      "product_id": "titan-seo-01202-fisioterapia",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
     },
     {
-      "product_id": "titan-redes-01198-turismo",
+      "product_id": "titan-redes-01202-fisioterapia",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-redes-01198-turismo",
+      "product_id": "titan-redes-01202-fisioterapia",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-redes-01198-turismo",
+      "product_id": "titan-redes-01202-fisioterapia",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-redes-01198-turismo",
+      "product_id": "titan-redes-01202-fisioterapia",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-redes-01198-turismo",
+      "product_id": "titan-redes-01202-fisioterapia",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
     },
     {
-      "product_id": "titan-emails-01198-turismo",
+      "product_id": "titan-emails-01202-fisioterapia",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-emails-01198-turismo",
+      "product_id": "titan-emails-01202-fisioterapia",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-emails-01198-turismo",
+      "product_id": "titan-emails-01202-fisioterapia",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-emails-01198-turismo",
+      "product_id": "titan-emails-01202-fisioterapia",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-emails-01198-turismo",
+      "product_id": "titan-emails-01202-fisioterapia",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
