@@ -1,123 +1,123 @@
 {
-  "hour_utc": "2027-01-02T00:00:00+00:00",
+  "hour_utc": "2027-01-02T07:00:00+00:00",
   "new_products": 4,
   "tasks": [
     {
-      "product_id": "titan-landing-01320-peluquerias",
+      "product_id": "titan-landing-01327-inmobiliarias",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-landing-01320-peluquerias",
+      "product_id": "titan-landing-01327-inmobiliarias",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-landing-01320-peluquerias",
+      "product_id": "titan-landing-01327-inmobiliarias",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-landing-01320-peluquerias",
+      "product_id": "titan-landing-01327-inmobiliarias",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-landing-01320-peluquerias",
+      "product_id": "titan-landing-01327-inmobiliarias",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
     },
     {
-      "product_id": "titan-seo-01320-peluquerias",
+      "product_id": "titan-seo-01327-inmobiliarias",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-seo-01320-peluquerias",
+      "product_id": "titan-seo-01327-inmobiliarias",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-seo-01320-peluquerias",
+      "product_id": "titan-seo-01327-inmobiliarias",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-seo-01320-peluquerias",
+      "product_id": "titan-seo-01327-inmobiliarias",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-seo-01320-peluquerias",
+      "product_id": "titan-seo-01327-inmobiliarias",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
     },
     {
-      "product_id": "titan-redes-01320-peluquerias",
+      "product_id": "titan-redes-01327-inmobiliarias",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-redes-01320-peluquerias",
+      "product_id": "titan-redes-01327-inmobiliarias",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-redes-01320-peluquerias",
+      "product_id": "titan-redes-01327-inmobiliarias",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-redes-01320-peluquerias",
+      "product_id": "titan-redes-01327-inmobiliarias",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-redes-01320-peluquerias",
+      "product_id": "titan-redes-01327-inmobiliarias",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
     },
     {
-      "product_id": "titan-emails-01320-peluquerias",
+      "product_id": "titan-emails-01327-inmobiliarias",
       "family": "Buscadores",
       "task": "Segmentar sector y necesidad",
       "status": "done"
     },
     {
-      "product_id": "titan-emails-01320-peluquerias",
+      "product_id": "titan-emails-01327-inmobiliarias",
       "family": "Ejecutores",
       "task": "Producir estructura y muestras",
       "status": "done"
     },
     {
-      "product_id": "titan-emails-01320-peluquerias",
+      "product_id": "titan-emails-01327-inmobiliarias",
       "family": "Reinversores",
       "task": "Controlar presupuesto y no gastar",
       "status": "done"
     },
     {
-      "product_id": "titan-emails-01320-peluquerias",
+      "product_id": "titan-emails-01327-inmobiliarias",
       "family": "Cazadores",
       "task": "Revisar calidad y preparar publicación orgánica",
       "status": "review_required"
     },
     {
-      "product_id": "titan-emails-01320-peluquerias",
+      "product_id": "titan-emails-01327-inmobiliarias",
       "family": "Cerradores",
       "task": "Conectar precio aprobado, Checkout y entrega posterior al pago",
       "status": "integration_blocked"
